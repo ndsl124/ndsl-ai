@@ -4,11 +4,7 @@
 
 **Interactive Sapphire 6-Node Audio Cube · Real-Time WebGL Raymarching · Android Hybrid Engine**
 
-[![Release v3.5](https://shields.io)](https://github.comndsl124/ndsl-ai/releases/tag/v3.5)
-[![Live 3D Web Demo](https://shields.io)](https://ndsl-ai.91ndsl.workers.dev)
-[![Platform](https://shields.io)](#installation--sha-256-verification)
-
-[🌐 **Try Live 3D Cube in Browser**](https://ndsl-ai.91ndsl.workers.dev) · [📲 **Download NDSL_AI_v3.5.apk**](https://github.comndsl124/ndsl-ai/releases/download/v3.5/NDSL_AI_v3.5.apk) · [📢 **Telegram @ndsl124**](https://t.mendsl124)
+[🌐 **Try Live 3D Cube in Browser**](https://ndsl-ai.91ndsl.workers.dev) · [📲 **Download NDSL_AI_v3.5.apk**](https://github.com/ndsl124/ndsl-ai/releases/download/v3.5/NDSL_AI_v3.5.apk) · [📢 **Telegram @ndsl124**](https://t.me/ndsl124)
 
 </div>
 
@@ -44,7 +40,7 @@
 
 ## 📲 Installation & SHA-256 Verification
 
-1. Download **`NDSL_AI_v3.5.apk`** from the [Official GitHub Release](https://github.comndsl124/ndsl-ai/releases/tag/v3.5) or [Web Showcase](https://ndsl-ai.91ndsl.workers.dev).
+1. Download **`NDSL_AI_v3.5.apk`** from the [Official GitHub Release](https://github.com/ndsl124/ndsl-ai/releases/tag/v3.5) or [Web Showcase](https://ndsl-ai.91ndsl.workers.dev).
 2. *(Optional)* Verify file integrity before installing:
    ``text
    \DB1DED49B96E62D3C4803336FF0D18DA376D2C76892B31AD3C90BD31EE14F25B  NDSL_AI_v3.5.apk
@@ -56,10 +52,10 @@
 ## 🌐 Official Links & Community
 
 * **Interactive 3D Web Showcase:** [https://ndsl-ai.91ndsl.workers.dev](https://ndsl-ai.91ndsl.workers.dev)
-* **GitHub Releases:** [https://github.comndsl124/ndsl-ai/releases/tag/v3.5](https://github.comndsl124/ndsl-ai/releases/tag/v3.5)
-* **Telegram Channel:** [@ndsl124](https://t.mendsl124)
-* **VK Community:** [https://vk.comndsl124](https://vk.comndsl124)
-* **Instagram:** [https://instagram.comndsl124](https://instagram.comndsl124)
+* **GitHub Releases:** [https://github.com/ndsl124/ndsl-ai/releases/tag/v3.5](https://github.com/ndsl124/ndsl-ai/releases/tag/v3.5)
+* **Telegram Channel:** [@ndsl124](https://t.me/ndsl124)
+* **VK Community:** [https://vk.com/ndsl124](https://vk.com/ndsl124)
+* **Instagram:** [https://instagram.com/ndsl124](https://instagram.com/ndsl124)
 
 ---
 
